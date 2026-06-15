@@ -1,6 +1,6 @@
 # Pintos  - Threads
 
-**CSC 4100 - Operating Systems**
+**Operating Systems**
 
 **Author:** Meshal Alotaibi
 
