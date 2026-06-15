@@ -1,4 +1,4 @@
-# Pintos Project 2 - Threads
+# Pintos  - Threads
 
 **CSC 4100 - Operating Systems**
 
@@ -8,7 +8,7 @@
 
 ## About This Project
 
-This is my implementation of Project 2 for Pintos operating system. I implemented the alarm clock, priority scheduling with donation, and the advanced MLFQS scheduler.
+This is my implementation for Pintos operating system. I implemented the alarm clock, priority scheduling with donation, and the advanced MLFQS scheduler.
 
 ## Test Results
 
@@ -98,9 +98,3 @@ make
 - Once per second: recalculate load_avg and all threads' recent_cpu
 - Uses 17.14 fixed-point format for precision
 
----
-
-## Course Info
-
-- **Course:** CSC 4100 - Operating Systems
-- **Semester:** Fall 2025
